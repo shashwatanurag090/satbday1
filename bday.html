@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Happy Birthday Satya ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+    background:#0f0f1a;
+    color:white;
+}
+
+.page{
+    min-height:100vh;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    padding:30px;
+    position:relative;
+    overflow:hidden;
+}
+
+.hidden{
+    display:none;
+}
+
+/* ---------- BACKGROUND ---------- */
+
+.stars{
+    position:absolute;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    overflow:hidden;
+    z-index:0;
+}
+
+.star{
+    position:absolute;
+    width:2px;
+    height:2px;
+    background:white;
+    border-radius:50%;
+    animation: twinkle 2s infinite ease-in-out;
+}
+
+@keyframes twinkle{
+    0%,100%{opacity:0.2;}
+    50%{opacity:1;}
+}
+
+/* ---------- LOGIN ---------- */
+
+.login-box{
+    z-index:2;
+    width:400px;
+    max-width:90%;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:25px;
+    padding:50px 35px;
+    text-align:center;
+    box-shadow:0 10px 40px rgba(0,0,0,0.4);
+}
+
+.login-box h1{
+    font-family:'Great Vibes',cursive;
+    font-size:55px;
+    color:#ffb6d9;
+    margin-bottom:10px;
+}
+
+.login-box p{
+    opacity:0.8;
+    margin-bottom:30px;
+}
+
+input{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:14px;
+    outline:none;
+    font-size:16px;
+    margin-bottom:20px;
+}
+
+button{
+    border:none;
+    padding:15px 35px;
+    border-radius:50px;
+    background:linear-gradient(135deg,#ff4f8b,#ff9ec7);
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    font-weight:600;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-3px) scale(1.03);
+    box-shadow:0 10px 20px rgba(255,105,180,0.4);
+}
+
+/* ---------- CAKE ---------- */
+
+.cake-container{
+    position:relative;
+    z-index:2;
+    text-align:center;
+}
+
+.cake{
+    position:relative;
+    width:220px;
+    margin:auto;
+    margin-top:40px;
+}
+
+.layer{
+    height:60px;
+    border-radius:20px;
+    margin-bottom:6px;
+    position:relative;
+}
+
+.layer1{
+    background:#ffb3c6;
+}
+
+.layer2{
+    background:#ff8fab;
+    width:180px;
+    margin:auto;
+}
+
+.layer3{
+    background:#fb6f92;
+    width:140px;
+    margin:auto;
+}
+
+.candle{
+    width:14px;
+    height:60px;
+    background:white;
+    position:absolute;
+    left:50%;
+    top:-55px;
+    transform:translateX(-50%);
+    border-radius:10px;
+}
+
+.flame{
+    width:20px;
+    height:20px;
+    background:gold;
+    border-radius:50%;
+    position:absolute;
+    top:-18px;
+    left:50%;
+    transform:translateX(-50%);
+    box-shadow:0 0 20px gold;
+    animation:flicker 0.4s infinite;
+}
+
+@keyframes flicker{
+    0%{transform:translateX(-50%) scale(1);}
+    50%{transform:translateX(-50%) scale(1.1);}
+    100%{transform:translateX(-50%) scale(0.95);}
+}
+
+/* ---------- MESSAGE ---------- */
+
+.title{
+    font-family:'Great Vibes',cursive;
+    font-size:80px;
+    color:#ffd6e8;
+    margin-bottom:20px;
+    animation:float 3s infinite ease-in-out;
+    text-align:center;
+}
+
+@keyframes float{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+}
+
+.message-box{
+    max-width:850px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:30px;
+    padding:40px;
+    line-height:1.9;
+    text-align:center;
+    z-index:2;
+    box-shadow:0 10px 40px rgba(0,0,0,0.4);
+}
+
+.message-box p{
+    font-size:18px;
+    color:#f3f3f3;
+}
+
+/* ---------- PHOTO ---------- */
+
+.photo{
+    width:320px;
+    height:420px;
+    border-radius:25px;
+    overflow:hidden;
+    margin:35px auto;
+    border:5px solid rgba(255,255,255,0.3);
+    box-shadow:0 10px 30px rgba(255,105,180,0.3);
+}
+
+.photo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* ---------- GIFT ---------- */
+
+.gift{
+    font-size:100px;
+    margin-top:20px;
+    animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-15px);}
+}
+
+/* ---------- HEARTS ---------- */
+
+.heart{
+    position:absolute;
+    color:#ff6fa5;
+    animation: fly 8s linear infinite;
+    opacity:0.7;
+}
+
+@keyframes fly{
+    from{
+        transform:translateY(100vh) scale(0.5);
+    }
+    to{
+        transform:translateY(-100vh) scale(1.5);
+    }
+}
+
+/* ---------- GIF ---------- */
+
+.gif{
+    width:250px;
+    border-radius:25px;
+    margin:25px auto;
+    box-shadow:0 10px 30px rgba(255,255,255,0.1);
+}
+
+/* ---------- FINAL TEXT ---------- */
+
+.signature{
+    margin-top:30px;
+    font-family:'Great Vibes',cursive;
+    font-size:45px;
+    color:#ffbdd7;
+}
+
+.fade{
+    animation:fadeIn 2s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+
+<section class="page" id="loginPage">
+
+    <div class="stars"></div>
+
+    <div class="login-box fade">
+        <h1>Sattu anurag jhaa❤️</h1>
+        <p>Surprise for my babyy, satiyaaa</p>
+
+        <input type="password" id="password" placeholder="Enter the secret password">
+
+        <button onclick="checkPassword()">Yoo doo ittt</button>
+    </div>
+</section>
+
+<!-- PAGE 2 -->
+
+<section class="page hidden" id="cakePage">
+
+    <div class="stars"></div>
+
+    <h1 class="title fade">Happy Birthday Satya jhaaa🎂</h1>
+
+    <div class="cake-container fade">
+
+        <div class="cake">
+            <div class="candle">
+                <div class="flame" id="flame"></div>
+            </div>
+
+            <div class="layer layer3"></div>
+            <div class="layer layer2"></div>
+            <div class="layer layer1"></div>
+        </div>
+
+        <br><br>
+
+        <button onclick="blowCandle()">Blow The Candle 🎉</button>
+
+    </div>
+</section>
+
+<!-- PAGE 3 -->
+
+<section class="page hidden" id="finalPage">
+
+    <div class="stars"></div>
+
+    <h1 class="title fade">Happy Birthday sattuuu!!!</h1>
+
+    <img class="gif fade" src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif">
+
+    <div class="gift">🎁</div>
+
+    <div class="photo fade">
+        <!-- PUT YOUR IMAGE HERE -->
+        <img src="C:\Users\namra\Downloads\Me-main\Me-main\python\sat\Image20260507000755.png">
+    </div>
+
+    <div class="message-box fade">
+
+        <p>
+            Dear Satya,<br><br>
+
+            Today is a very special day sattu both for me nd for u too
+            It is the day u were born satyaa jhaa
+
+            You came into my life unexpectedelyy
+            turning ordinary moments into memories idk if i could i forget
+            Your smile, voice, lips omgg satyaa
+            and i really love u more than u think
+
+            I never knew i will get this much attached to you
+            until I met you.
+
+            Thank you for having care for mee
+            my sattuu
+            u are my fav notificationn
+            and i will love u forever nd ever nd ever
+
+            No matter where life takes us,
+            hmesha sath m khada rhungaa,
+            support krunga,
+            tang krungaa,
+            protect krunga,
+            and love you forever
+
+            On your special day,
+            i wish tm hmesha hsoo, hmesha
+            your dreams to come true,
+            and hmesha khush rho nd mere sath hi smjhii
+
+            You deserve everything, lit everything, i respect u very much
+
+            Astronaut ki trf s happy birthday my princess!!
+        </p>
+
+        <div class="signature">
+            Forever Yours,<br>
+            ❤️
+        </div>
+
+    </div>
+</section>
+
+<script>
+
+/* ---------- STARS ---------- */
+
+function createStars(){
+    const starsContainers = document.querySelectorAll('.stars');
+
+    starsContainers.forEach(container => {
+
+        for(let i=0;i<120;i++){
+
+            const star = document.createElement('div');
+            star.classList.add('star');
+
+            star.style.left = Math.random()*100 + '%';
+            star.style.top = Math.random()*100 + '%';
+
+            star.style.animationDelay = Math.random()*2 + 's';
+
+            container.appendChild(star);
+        }
+    });
+}
+
+createStars();
+
+/* ---------- HEARTS ---------- */
+
+function createHeart(){
+
+    const heart = document.createElement('div');
+
+    heart.classList.add('heart');
+
+    heart.innerHTML = '❤';
+
+    heart.style.left = Math.random()*100 + 'vw';
+
+    heart.style.fontSize = Math.random()*25 + 15 + 'px';
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },8000);
+}
+
+setInterval(createHeart,400);
+
+/* ---------- PASSWORD ---------- */
+
+function checkPassword(){
+
+    const pass = document.getElementById('password').value;
+
+    // CHANGE PASSWORD HERE
+    if(pass === "satya123"){
+
+        document.getElementById('loginPage').classList.add('hidden');
+        document.getElementById('cakePage').classList.remove('hidden');
+
+    }else{
+        alert("Wrong password babyyy");
+    }
+}
+
+/* ---------- BLOW CANDLE ---------- */
+
+function blowCandle(){
+
+    document.getElementById('flame').style.display = 'none';
+
+    setTimeout(()=>{
+
+        document.getElementById('cakePage').classList.add('hidden');
+        document.getElementById('finalPage').classList.remove('hidden');
+
+    },1500);
+}
+
+</script>
+
+</body>
+</html>
